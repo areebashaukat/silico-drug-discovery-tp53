@@ -1,0 +1,11 @@
+=== TASK 4: TARGET-LIGAND AFFINITY SCREENING SUMMARY ===
+Receptor Structure: receptor_chainA_clean.pdb (1535 atoms)
+Pocket Centroid (X, Y, Z): (61.540, 31.195, 61.254)
+Hotspot Polar / Hydrophobic Residues: 5 / 0
+Candidates Screened: 4
+
+Ranked Binding Predictions (Lower Delta G = Stronger Predicted Affinity):
+  1. PhiKan083_like: Delta G = -3.33 kcal/mol | RMSD = 1.38 A | HBonds = 4, Hydrophobic = 7, Pi = 2
+  2. PK7088_like: Delta G = -3.07 kcal/mol | RMSD = 1.68 A | HBonds = 3, Hydrophobic = 7, Pi = 2
+  3. Control_Benzamide: Delta G = -1.88 kcal/mol | RMSD = 1.63 A | HBonds = 2, Hydrophobic = 7, Pi = 1
+  4. PRIMA1_analog: Delta G = -1.47 kcal/mol | RMSD = 1.53 A | HBonds = 2, Hydrophobic = 2, Pi = 2

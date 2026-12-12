@@ -1,0 +1,21 @@
+hit_id	hit_def	e_value	identity_pct	align_length	score
+sp|P04637.4|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Antigen NY-CO-13; AltName: Full=Phosphoprotein p53; AltName: Full=Tumor suppressor p53 [Homo sapiens]	0.00e+00	100.00	393	2101.0
+sp|P56423.2|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Macaca fascicularis] >sp|P56424.1| RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Macaca mulatta] >sp|P61260.1| RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Macaca fuscata fuscata]	0.00e+00	95.67	393	2020.0
+sp|P13481.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Chlorocebus aethiops]	0.00e+00	95.67	393	2015.0
+sp|Q9TTA1.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Tupaia belangeri]	0.00e+00	93.13	393	1824.0
+sp|O36006.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Marmota monax]	0.00e+00	86.01	393	1735.0
+sp|Q95330.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Oryctolagus cuniculus]	0.00e+00	86.04	394	1680.0
+sp|Q8SPZ3.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Delphinapterus leucas]	0.00e+00	84.77	394	1631.0
+sp|Q9WUR6.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Cavia porcellus]	0.00e+00	78.23	395	1594.0
+sp|Q00366.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Mesocricetus auratus]	0.00e+00	78.30	401	1580.0
+sp|Q9TUB2.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Sus scrofa]	0.00e+00	81.52	395	1579.0
+sp|O09185.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Cricetulus griseus]	0.00e+00	77.16	394	1578.0
+sp|Q29537.2|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Canis lupus familiaris]	0.00e+00	80.46	394	1556.0
+sp|P02340.4|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Mus musculus]	0.00e+00	77.35	393	1543.0
+sp|P67938.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Bos indicus] >sp|P67939.1| RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Bos taurus]	0.00e+00	80.20	394	1529.0
+sp|P51664.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Ovis aries]	0.00e+00	78.43	394	1518.0
+sp|P41685.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Felis catus]	0.00e+00	79.70	394	1509.0
+sp|P10361.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Rattus norvegicus]	0.00e+00	75.43	403	1509.0
+sp|Q64662.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Otospermophilus beecheyi]	0.00e+00	86.03	315	1364.0
+sp|P79892.2|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Equus caballus]	9.09e-154	81.51	292	1125.0
+sp|Q29480.1|	RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Equus asinus]	3.18e-125	87.44	207	929.0

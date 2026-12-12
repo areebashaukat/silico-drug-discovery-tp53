@@ -1,0 +1,5 @@
+Rank	Ligand	Delta_G_kcal_mol	Est_RMSD_A	Heavy_Atoms	Est_HBonds	Est_Hydrophobic	Est_Pi_Contacts	SMILES
+1	PhiKan083_like	-3.33	1.38	14	4	7	2	CC(C)N1CCN(CC1)C(=O)CNc2ccc(cc2)Cl
+2	PK7088_like	-3.07	1.68	4	3	7	2	Cc1ccc(cc1)NC(=O)c2ccncc2
+3	Control_Benzamide	-1.88	1.63	3	2	7	1	c1ccc(cc1)C(=O)N
+4	PRIMA1_analog	-1.47	1.53	9	2	2	2	O=C1CCCN1C2CC2

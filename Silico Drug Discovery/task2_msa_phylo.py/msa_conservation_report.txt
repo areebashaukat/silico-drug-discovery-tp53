@@ -1,0 +1,13 @@
+=== MSA CONSERVATION & MOTIF SUMMARY ===
+Alignment file: tp53_aligned.fas
+Total sequences: 8
+Total alignment length: 422
+Strict invariant columns (100% across all 8, no gaps): 0
+100% conserved among non-gap residues: 11
+High conservation (>=75% of all sequences): 36
+
+--- Strict Invariant Residues (Col_1based: AA) ---
+None
+
+--- Conserved Regions / Motif Windows (Start-End in Alignment) ---
+  Cols 86-92 (Human ref slice: PTPAAPA)

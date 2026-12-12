@@ -1,0 +1,23 @@
+TP53 COMPUTATIONAL PIPELINE REPORT
+========================================
+Query Record : NP_000537.3 (NP_000537.3 cellular tumor antigen p53 isoform a [Homo sapiens])
+Sequence Len : 393 aa
+Filtered Hits: 20 (saved in filtered_homologs.tsv)
+
+Top Filtered Homologs (up to 5):
+  1. sp|P04637.4| | E-val: 0.00e+00 | Identity: 100.00% | RecName: Full=Cellular tumor antigen p53; AltName: Full=Antigen NY-CO-13; AltNam
+  2. sp|P56423.2| | E-val: 0.00e+00 | Identity: 95.67% | RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Ma
+  3. sp|P13481.1| | E-val: 0.00e+00 | Identity: 95.67% | RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Ch
+  4. sp|Q9TTA1.1| | E-val: 0.00e+00 | Identity: 93.13% | RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Tu
+  5. sp|O36006.1| | E-val: 0.00e+00 | Identity: 86.01% | RecName: Full=Cellular tumor antigen p53; AltName: Full=Tumor suppressor p53 [Ma
+
+Reference Hotspot Residue Check:
+  - Pos 175 (R->R): match=True | DNA-binding domain structural hotspot
+  - Pos 245 (G->G): match=True | L3 loop hotspot
+  - Pos 248 (R->R): match=True | DNA-contact hotspot
+  - Pos 249 (R->R): match=True | L3 loop hotspot
+  - Pos 273 (R->R): match=True | DNA-contact hotspot
+  - Pos 282 (R->R): match=True | H2 helix hotspot
+
+Note: Reference hotspot checks confirm wild-type residues in human_tp53.fasta;
+external patient/clinical VCF or ClinVar tables can be plugged in here for sample variant screening.

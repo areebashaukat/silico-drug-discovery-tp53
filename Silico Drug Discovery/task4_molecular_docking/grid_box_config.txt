@@ -1,0 +1,7 @@
+=== DOCKING RECEPTOR & GRID BOX PARAMETERS ===
+Source Structure: 1tup.pdb (Chain A)
+Cleaned Receptor PDB: receptor_chainA_clean.pdb
+Hotspot residues used for center: [175, 245, 248, 249, 273, 282]
+Grid Center (X, Y, Z): (61.540, 31.195, 61.254)
+Grid Size   (X, Y, Z): (22.000, 22.000, 22.000) Angstroms
+Exhaustiveness: 8

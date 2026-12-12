@@ -1,0 +1,23 @@
+=== RAMACHANDRAN STEREochemical AUDIT: 1TUP_experimental ===
+PDB File: 1tup.pdb
+Evaluated non-terminal residues (with valid phi/psi): 579
+Favored:  454 (78.41%)
+Allowed:  107 (18.48%)
+Outliers: 18 (3.11%)
+
+--- Sample Outliers (up to 15) ---
+  Chain A | ASP 184: phi=-141.0 deg, psi=21.5 deg
+  Chain A | VAL 225: phi=-17.8 deg, psi=128.5 deg
+  Chain A | MET 237: phi=-97.3 deg, psi=21.3 deg
+  Chain B | GLN 100: phi=-110.9 deg, psi=43.5 deg
+  Chain B | THR 118: phi=-118.6 deg, psi=25.6 deg
+  Chain B | CYS 182: phi=-94.1 deg, psi=21.3 deg
+  Chain B | ASP 184: phi=-115.2 deg, psi=-175.8 deg
+  Chain C | THR 118: phi=-86.4 deg, psi=35.8 deg
+  Chain C | CYS 135: phi=-162.6 deg, psi=-177.9 deg
+  Chain C | LYS 139: phi=-73.5 deg, psi=-176.4 deg
+  Chain C | ARG 181: phi=-96.3 deg, psi=43.0 deg
+  Chain C | CYS 182: phi=-171.5 deg, psi=-53.1 deg
+  Chain C | ASP 186: phi=73.5 deg, psi=70.6 deg
+  Chain C | ARG 202: phi=-81.2 deg, psi=21.5 deg
+  Chain C | VAL 225: phi=8.7 deg, psi=-59.1 deg
